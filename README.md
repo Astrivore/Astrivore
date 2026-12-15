@@ -44,7 +44,7 @@ Here are some ideas to get you started:
 | 🎭 **定位** | 全栈工程师 × AI Agent 构建者 |
 | ⚔️ **核心技术栈** | `C++` · `React` · `Python` |
 | 🔮 **当前探索** | Autonomous AI Agent、工具调用（Tool Use / MCP）与高性能全栈应用 |
-| 📫 **找到我** | [GitHub](https://github.com/Astrivore) · [Email](mailto:your-email@example.com) · [Blog](https://你的博客地址) |
+| 📫 **找到我** | [GitHub](https://github.com/Astrivore) · [Email](mailto:your-email@example.com) · [Blog](https://blog.astrivore.com/) |
 
 ---
 
